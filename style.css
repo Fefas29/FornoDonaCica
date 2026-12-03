@@ -1,0 +1,321 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+    color: #4b3528;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* MENU */
+
+header {
+    padding: 20px 0;
+    border-bottom: 1px solid #eadfce;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #75452e;
+}
+
+.logo small {
+    color: #b65c3b;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b65c3b;
+}
+
+.pedido {
+    background-color: #b65c3b;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+/* INÍCIO */
+
+.inicio {
+    padding: 70px 0;
+}
+
+.inicio-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.texto {
+    width: 50%;
+}
+
+.tag {
+    color: #b65c3b;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #b65c3b;
+}
+
+.texto p {
+    line-height: 1.7;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #b65c3b;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+.botao:hover {
+    background-color: #940808;
+}
+
+.foto-principal {
+    width: 50%;
+    height: 400px;
+    background-color: #f0e4d3;
+    border-radius: 30px;
+    border: 50px #170600;
+}
+
+.foto-principal img {
+  mix-blend-mode: multiply; /* remove áreas claras do fundo */
+  position: right;
+}
+
+/* PRODUTOS */
+
+.produtos {
+    background-color: #f3e9dc;
+    padding: 70px 0;
+}
+
+.titulo {
+    margin-bottom: 35px;
+}
+
+.titulo h2 {
+    font-size: 35px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background-color: #fffaf3;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.foto {
+    border-radius: 10px;
+    height: 200px;
+    background-color: #e8d9c5;
+}
+
+.produto h3 {
+    font-size: 22px;
+    margin: 18px;
+}
+
+.produto p {
+    margin: 0 18px;
+    line-height: 1.6;
+    color: #76604d;
+}
+
+/* SOBRE */
+
+.sobre {
+    padding: 70px 0;
+}
+
+.sobre-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre-foto {
+    width: 50%;
+    height: 400px;
+    background-color: #e8d9c5;
+    border-radius: 8px;
+}
+.sobre-foto img {
+    border-radius: 10px;
+
+}
+
+.sobre-texto {
+    width: 50%;
+}
+
+.sobre-texto h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.assinatura {
+    color: #b65c3b;
+    margin-top: 25px;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 60px 0;
+    background-color: #b65c3b;
+    color: white;
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    margin-bottom: 10px;
+}
+
+.contato .tag {
+    color: #ffe2bd;
+}
+
+.contato .botao {
+    background-color: #fffaf3;
+    color: #75452e;
+}
+
+/* RODAPÉ */
+
+footer {
+    padding: 30px 0;
+}
+
+.rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.rodape p {
+    font-size: 13px;
+    color: #76604d;
+}
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #6F4E37; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #b65c3b; 
+}
+
+
+/* TESTES */
+
+/* ANIMAÇÕES COM VIEW-TIMELINE */
+
+/* 1. Define a animação de entrada */
+@keyframes surgir-ao-rolar {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 2. Aplica nos cards de produtos e na seção Sobre */
+.produto,
+.sobre-foto,
+.sobre-texto {
+  /* Cria a linha do tempo monitorando a entrada do elemento na tela */
+  view-timeline-name: --revelar;
+  view-timeline-axis: block;
+
+  /* Vincula a animação à linha do tempo */
+  animation-timeline: --revelar;
+  animation-name: surgir-ao-rolar;
+  animation-fill-mode: both;
+  animation-duration: 1ms; /* Necessário para o Firefox */
+
+  /* Faz a animação terminar quando o elemento chega ao meio da tela */
+  animation-range: entry 0% cover 40%;
+}
